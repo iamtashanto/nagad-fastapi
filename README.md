@@ -9,6 +9,18 @@ pip install "git+https://github.com/iamtashanto/nagad-python.git@v0.1.0"
 pip install "git+https://github.com/iamtashanto/nagad-fastapi.git@v0.1.0"
 ```
 
+## Try a demo without sandbox
+
+Run the local payment bridge simulator with Node.js and npm.
+
+```sh
+npx --yes --package=nagad-server@0.1.3 nagad-demo
+```
+
+Use the bridge URL and bearer token printed in your terminal to configure this SDK.
+Create a checkout, open the returned local URL and select a simulated outcome.
+The demo uses no merchant credentials, Redis or real funds. [Open the demo guide](https://nagad-sdk.tashanto.com/docs/demo/).
+
 ## Connect
 
 Set `NAGAD_BRIDGE_URL` to the bridge origin or reverse-proxy prefix and `NAGAD_BRIDGE_TOKEN` to the bridge's bearer credential. Both belong in server-side configuration.
